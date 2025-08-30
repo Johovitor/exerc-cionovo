@@ -1,7 +1,7 @@
 import { Cliente, ClienteService } from "./classes.js";
 import { mostrarMensagem, criarItemCliente } from "./utils.js";
 
-const API_BASE = "https://crudcrud.com/api/77077cd36d6f4b70a341d61eac1bcaec/clientes";
+const API_BASE = "https://crudcrud.com/api/497806e8c8694a6dbf17467a8c86b402/clientes";
 const clienteService = new ClienteService(API_BASE);
 
 const form = document.getElementById("cliente-form");
@@ -60,3 +60,4 @@ async function excluirCliente(id) {
 }
 
 carregarClientes();
+
